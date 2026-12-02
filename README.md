@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="https://github.com/yazan-eissa.png" width="120" style="border-radius:50%" />
-</p>
 <h1 align="center">Hi, I'm Yazan Eissa 👋</h1>
 <p align="center">
   <b>Software Engineering Student | Backend & Full-Stack Development</b><br>
