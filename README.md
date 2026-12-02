@@ -51,6 +51,5 @@ REST APIs · SQLAlchemy · SQL · Agile/Scrum · Unit Testing · OOP · Secure C
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yazan-eissa&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yazan-eissa&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=yazan-eissa&theme=tokyonight&hide_border=true" />
 </p>
